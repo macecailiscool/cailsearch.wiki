@@ -1,4 +1,4 @@
-Cail Search is an open-source search engine developed by Mace, a non-binary 13-year-old student. It uses Google Programmable Search Engine API to deliver search results to users.
+Cail Search is an open-source search engine developed by Mace Cail. It uses Google Programmable Search Engine API to deliver search results to users.
 
 The idea behind Cail Search was to create a fast and easy-to-use search engine that could be useful for Mace's school and others who may find it helpful. The search engine is designed to be responsive and mobile-friendly, making it accessible on a wide range of devices.
 
